@@ -1,0 +1,15 @@
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/bin/Debug/net7.0/T0TestSomething
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/bin/Debug/net7.0/T0TestSomething.deps.json
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/bin/Debug/net7.0/T0TestSomething.runtimeconfig.json
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/bin/Debug/net7.0/T0TestSomething.dll
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/bin/Debug/net7.0/T0TestSomething.pdb
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/T0TestSomething.csproj.AssemblyReference.cache
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/T0TestSomething.GeneratedMSBuildEditorConfig.editorconfig
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/T0TestSomething.AssemblyInfoInputs.cache
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/T0TestSomething.AssemblyInfo.cs
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/T0TestSomething.csproj.CoreCompileInputs.cache
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/T0TestSomething.dll
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/refint/T0TestSomething.dll
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/T0TestSomething.pdb
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/T0TestSomething.genruntimeconfig.cache
+/Users/maksymvasyliev/Projects/T0TestSomething/T0TestSomething/obj/Debug/net7.0/ref/T0TestSomething.dll
